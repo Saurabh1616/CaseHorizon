@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "npm --prefix web ci",
+  "buildCommand": "NEXT_PUBLIC_LIVE_API=/api/live npm --prefix web run build",
+  "outputDirectory": "web/out",
+  "regions": ["bom1"],
+  "functions": {
+    "api/live.py": {
+      "maxDuration": 60,
+      "excludeFiles": "{.claude,.github,web/node_modules,web/.next,web/out,web/src,web/public/courts}/**"
+    }
+  }
+}

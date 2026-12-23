@@ -1,0 +1,37 @@
+name: Sync judgments
+
+on:
+  schedule:
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-intelligence:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Read the High Court and Supreme Court archives
+        run: python pipeline/sync_judgments.py
+
+      - name: Commit updated portal intelligence JSON
+        run: |
+          # Vercel only builds commits whose author it can match to the repository owner.
+          git config user.name "${{ github.repository_owner }}"
+          git config user.email "${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com"
+          git add web/public/data/
+          if git diff --staged --quiet; then
+            echo "No new changes detected."
+          else
+            git commit -m "chore(data): sync court judgments"
+            git push
+          fi

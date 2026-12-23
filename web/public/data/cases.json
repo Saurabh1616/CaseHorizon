@@ -1,0 +1,1499 @@
+[
+ {
+  "id": "CH-DEL-2021-002",
+  "case_number": "SC/489/2021 (CBI Special)",
+  "cnr": "DLCT01-011842-2021",
+  "title": "Multi-State Fintech Loan App Extortion & Shell Mule Network",
+  "summary": "Prosecution involving cross-border cyber extortion, forged KYC mule accounts, and money laundering across 140+ complainant victims.",
+  "court": "High Court of Delhi",
+  "court_tier": "Special / CBI / ED",
+  "state": "Delhi",
+  "category": "Cybercrime",
+  "raw_sections": "u/s 420 IPC, 120B I.P.C., IT Act 66D, PMLA 3",
+  "normalized_sections": [
+   {
+    "canonical": "IPC:420",
+    "statute": "IPC",
+    "section": "420",
+    "equivalent": "BNS:318",
+    "description": "Cheating & Dishonest Inducement"
+   },
+   {
+    "canonical": "IPC:120B",
+    "statute": "IPC",
+    "section": "120B",
+    "equivalent": "BNS:61",
+    "description": "Criminal Conspiracy"
+   },
+   {
+    "canonical": "PMLA:3",
+    "statute": "PMLA",
+    "section": "3",
+    "equivalent": "",
+    "description": "PMLA:3"
+   },
+   {
+    "canonical": "IT_ACT:66D",
+    "statute": "IT_ACT",
+    "section": "66D",
+    "equivalent": "",
+    "description": "IT_ACT:66D"
+   }
+  ],
+  "filing_date": "2021-07-19",
+  "next_hearing_date": "2026-12-11",
+  "months_pending": 64,
+  "days_since_substantive": 148,
+  "stage": "Awaiting FSL Forensics & Supplementary Chargesheet",
+  "status_tags": [
+   "Active",
+   "Pending",
+   "Hyped",
+   "High Crowd Engagement"
+  ],
+  "undertrial_custody": true,
+  "is_sample": true,
+  "source_url": "",
+  "source_name": "Sample data",
+  "hearings": [
+   {
+    "date": "2024-06-12",
+    "purpose": "Framing of charges",
+    "order_text": "Arguments on charge heard.",
+    "category": "Framing of Charges",
+    "substantive": true,
+    "extracted": {
+     "raw_text": "Arguments on charge heard.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "Not specified",
+     "event_category": "administrative / misc",
+     "substantive_progress": false,
+     "confidence": 0.55,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2025-01-18",
+    "purpose": "Awaiting FSL report",
+    "order_text": "FSL report not filed; adjourned to 22.04.",
+    "category": "Awaiting Report / FSL / Investigation",
+    "substantive": false,
+    "extracted": {
+     "raw_text": "FSL report not filed; adjourned to 22.04.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "22.04",
+     "event_category": "procedural order",
+     "substantive_progress": false,
+     "confidence": 0.65,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2025-05-09",
+    "purpose": "Awaiting FSL report",
+    "order_text": "Awaiting status report from cyber lab; put up on 19.08.",
+    "category": "Awaiting Report / FSL / Investigation",
+    "substantive": false,
+    "extracted": {
+     "raw_text": "Awaiting status report from cyber lab; put up on 19.08.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": true,
+     "next_hearing_date": "19.08",
+     "event_category": "procedural order",
+     "substantive_progress": false,
+     "confidence": 0.75,
+     "needs_human_review": false
+    }
+   },
+   {
+    "date": "2025-10-14",
+    "purpose": "Procedural delay - accused absent",
+    "order_text": "Accused absent, exemption allowed, put up on 03.02.",
+    "category": "Misc. Procedural Listing",
+    "substantive": false,
+    "extracted": {
+     "raw_text": "Accused absent, exemption allowed, put up on 03.02.",
+     "accused_absent": true,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "03.02",
+     "event_category": "procedural order",
+     "substantive_progress": false,
+     "confidence": 0.75,
+     "needs_human_review": false
+    }
+   },
+   {
+    "date": "2026-07-08",
+    "purpose": "Counsel unavailable",
+    "order_text": "Time sought by defence; pass over and adjourned.",
+    "category": "Procedural Delay / Adjournment",
+    "substantive": false,
+    "extracted": {
+     "raw_text": "Time sought by defence; pass over and adjourned.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "Not specified",
+     "event_category": "procedural order",
+     "substantive_progress": false,
+     "confidence": 0.55,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2026-10-19",
+    "purpose": "Awaiting supplementary report",
+    "order_text": "Status report not filed; listed on 11.12.2026.",
+    "category": "Awaiting Report / FSL / Investigation",
+    "substantive": false,
+    "extracted": {
+     "raw_text": "Status report not filed; listed on 11.12.2026.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": true,
+     "next_hearing_date": "11.12.2026",
+     "event_category": "procedural order",
+     "substantive_progress": false,
+     "confidence": 0.75,
+     "needs_human_review": false
+    }
+   }
+  ],
+  "intelligence": {
+   "remaining_months_low": 4,
+   "remaining_months_high": 11,
+   "remaining_months_median": 7.1,
+   "prob_pending_gt_12m": 0.82,
+   "hazard_ratio": 0.405,
+   "stall_score": 95,
+   "stall_flags": [
+    "5 consecutive non-substantive hearings",
+    "No substantive progress in 148 days",
+    "High adjournment ratio (83%)",
+    "Repeated procedural loop at 'Awaiting FSL Forensics & Supplementary Chargesheet'",
+    "Approaching statutory detention review threshold (BNSS S.479 / CrPC 436A) — human check"
+   ],
+   "non_substantive_streak": 5,
+   "adjournment_ratio": 0.83,
+   "priority": "Urgent Review"
+  }
+ },
+ {
+  "id": "CH-BOM-2020-003",
+  "case_number": "Sessions Case 912/2020",
+  "cnr": "MHMC02-008312-2020",
+  "title": "State vs. Accused (Undertrial Prolonged Detention — Robbery & Assault)",
+  "summary": "Legal-aid priority watch: undertrial in custody >5.5 years with 6 consecutive non-substantive listings due to witness non-service and escort delays.",
+  "court": "High Court of Bombay",
+  "court_tier": "District / Sessions",
+  "state": "Maharashtra",
+  "category": "Criminal",
+  "raw_sections": "Indian Penal Code 1860 S-392/397/34, BNS 309",
+  "normalized_sections": [
+   {
+    "canonical": "IPC:392",
+    "statute": "IPC",
+    "section": "392",
+    "equivalent": "",
+    "description": "IPC:392"
+   },
+   {
+    "canonical": "IPC:397",
+    "statute": "IPC",
+    "section": "397",
+    "equivalent": "",
+    "description": "IPC:397"
+   },
+   {
+    "canonical": "IPC:34",
+    "statute": "IPC",
+    "section": "34",
+    "equivalent": "BNS:3(5)",
+    "description": "Common Intention"
+   },
+   {
+    "canonical": "BNS:309",
+    "statute": "BNS",
+    "section": "309",
+    "equivalent": "",
+    "description": "BNS:309"
+   }
+  ],
+  "filing_date": "2020-02-10",
+  "next_hearing_date": "2026-12-09",
+  "months_pending": 81,
+  "days_since_substantive": 245,
+  "stage": "Prosecution Evidence (PW-3 Pending)",
+  "status_tags": [
+   "Pending",
+   "Active"
+  ],
+  "undertrial_custody": true,
+  "is_sample": true,
+  "source_url": "",
+  "source_name": "Sample data",
+  "hearings": [
+   {
+    "date": "2025-03-14",
+    "purpose": "PW-2 Witness examination",
+    "order_text": "PW-2 examined and cross-examined.",
+    "category": "Evidence & Witness Examination",
+    "substantive": true,
+    "extracted": {
+     "raw_text": "PW-2 examined and cross-examined.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": true,
+     "awaiting_report": false,
+     "next_hearing_date": "Not specified",
+     "event_category": "substantive order",
+     "substantive_progress": true,
+     "confidence": 0.65,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2025-07-11",
+    "purpose": "Summons to PW-3 unserved",
+    "order_text": "Re-issue summons to PW-3; put up on 18.09.",
+    "category": "Evidence & Witness Examination",
+    "substantive": true,
+    "extracted": {
+     "raw_text": "Re-issue summons to PW-3; put up on 18.09.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "18.09",
+     "event_category": "procedural order",
+     "substantive_progress": false,
+     "confidence": 0.65,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2025-11-20",
+    "purpose": "Escort unavailable from prison",
+    "order_text": "Accused not produced through VC; adjourned.",
+    "category": "Misc. Procedural Listing",
+    "substantive": false,
+    "extracted": {
+     "raw_text": "Accused not produced through VC; adjourned.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "Not specified",
+     "event_category": "procedural order",
+     "substantive_progress": false,
+     "confidence": 0.55,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2026-03-06",
+    "purpose": "Judge on leave",
+    "order_text": "Presiding officer on training; put up on 14.06.",
+    "category": "Procedural Delay / Adjournment",
+    "substantive": false,
+    "extracted": {
+     "raw_text": "Presiding officer on training; put up on 14.06.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "14.06",
+     "event_category": "procedural order",
+     "substantive_progress": false,
+     "confidence": 0.65,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2026-07-29",
+    "purpose": "Notice / NBW to witness",
+    "order_text": "Bailable warrant to IO/PW-3; adjourned.",
+    "category": "Evidence & Witness Examination",
+    "substantive": true,
+    "extracted": {
+     "raw_text": "Bailable warrant to IO/PW-3; adjourned.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "Not specified",
+     "event_category": "procedural order",
+     "substantive_progress": false,
+     "confidence": 0.55,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2026-10-28",
+    "purpose": "Bar abstaining / adjournment",
+    "order_text": "Adjourned at request; put up on 09.12.2026.",
+    "category": "Procedural Delay / Adjournment",
+    "substantive": false,
+    "extracted": {
+     "raw_text": "Adjourned at request; put up on 09.12.2026.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "09.12.2026",
+     "event_category": "procedural order",
+     "substantive_progress": false,
+     "confidence": 0.65,
+     "needs_human_review": true
+    }
+   }
+  ],
+  "intelligence": {
+   "remaining_months_low": 1,
+   "remaining_months_high": 4,
+   "remaining_months_median": 2.0,
+   "prob_pending_gt_12m": 0.95,
+   "hazard_ratio": 0.831,
+   "stall_score": 74,
+   "stall_flags": [
+    "No substantive progress in 245 days",
+    "Repeated procedural loop at 'Prosecution Evidence (PW-3 Pending)'",
+    "Approaching statutory detention review threshold (BNSS S.479 / CrPC 436A) — human check"
+   ],
+   "non_substantive_streak": 1,
+   "adjournment_ratio": 0.5,
+   "priority": "Urgent Review"
+  }
+ },
+ {
+  "id": "CH-CAL-2019-009",
+  "case_number": "GR Case 1408/2019",
+  "cnr": "WBCC03-004129-2019",
+  "title": "Chit-Fund Investor Restitution & Asset Attachment Trial",
+  "summary": "Long-pending multi-accused financial fraud trial with 312 prosecution witnesses and repeated warrant/service bottlenecks.",
+  "court": "High Court of Calcutta",
+  "court_tier": "District / Sessions",
+  "state": "West Bengal",
+  "category": "Economic / Fraud",
+  "raw_sections": "u/s 420/406/120B IPC",
+  "normalized_sections": [
+   {
+    "canonical": "IPC:420",
+    "statute": "IPC",
+    "section": "420",
+    "equivalent": "BNS:318",
+    "description": "Cheating & Dishonest Inducement"
+   },
+   {
+    "canonical": "IPC:406",
+    "statute": "IPC",
+    "section": "406",
+    "equivalent": "BNS:316",
+    "description": "Criminal Breach of Trust"
+   },
+   {
+    "canonical": "IPC:120B",
+    "statute": "IPC",
+    "section": "120B",
+    "equivalent": "BNS:61",
+    "description": "Criminal Conspiracy"
+   }
+  ],
+  "filing_date": "2019-06-14",
+  "next_hearing_date": "2026-12-19",
+  "months_pending": 90,
+  "days_since_substantive": 195,
+  "stage": "Prosecution Evidence",
+  "status_tags": [
+   "Pending",
+   "High Crowd Engagement"
+  ],
+  "undertrial_custody": false,
+  "is_sample": true,
+  "source_url": "",
+  "source_name": "Sample data",
+  "hearings": [
+   {
+    "date": "2025-05-20",
+    "purpose": "PW-18 cross-examination",
+    "order_text": "PW-18 partly examined.",
+    "category": "Evidence & Witness Examination",
+    "substantive": true,
+    "extracted": {
+     "raw_text": "PW-18 partly examined.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "Not specified",
+     "event_category": "administrative / misc",
+     "substantive_progress": false,
+     "confidence": 0.55,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2025-09-10",
+    "purpose": "Accused absent, NBW issued",
+    "order_text": "Accused absent, NBW issued, put up on 12.12.",
+    "category": "Notice / Summons / Appearance",
+    "substantive": false,
+    "extracted": {
+     "raw_text": "Accused absent, NBW issued, put up on 12.12.",
+     "accused_absent": true,
+     "nbw_issued": true,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "12.12",
+     "event_category": "procedural order",
+     "substantive_progress": false,
+     "confidence": 0.85,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2026-01-16",
+    "purpose": "Awaiting execution report of NBW",
+    "order_text": "NBW report awaited; adjourned.",
+    "category": "Awaiting Report / FSL / Investigation",
+    "substantive": false,
+    "extracted": {
+     "raw_text": "NBW report awaited; adjourned.",
+     "accused_absent": false,
+     "nbw_issued": true,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "Not specified",
+     "event_category": "procedural order",
+     "substantive_progress": false,
+     "confidence": 0.65,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2026-05-22",
+    "purpose": "Counsel unavailable",
+    "order_text": "Adjourned on request; put up on 09.09.",
+    "category": "Procedural Delay / Adjournment",
+    "substantive": false,
+    "extracted": {
+     "raw_text": "Adjourned on request; put up on 09.09.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "09.09",
+     "event_category": "procedural order",
+     "substantive_progress": false,
+     "confidence": 0.65,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2026-09-09",
+    "purpose": "Not reached",
+    "order_text": "Put up on 19.12.2026 for evidence.",
+    "category": "Procedural Delay / Adjournment",
+    "substantive": false,
+    "extracted": {
+     "raw_text": "Put up on 19.12.2026 for evidence.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "19.12.2026",
+     "event_category": "procedural order",
+     "substantive_progress": false,
+     "confidence": 0.65,
+     "needs_human_review": true
+    }
+   }
+  ],
+  "intelligence": {
+   "remaining_months_low": 10,
+   "remaining_months_high": 26,
+   "remaining_months_median": 16.7,
+   "prob_pending_gt_12m": 0.51,
+   "hazard_ratio": 0.395,
+   "stall_score": 80,
+   "stall_flags": [
+    "4 consecutive non-substantive hearings",
+    "No substantive progress in 195 days",
+    "High adjournment ratio (80%)",
+    "Repeated procedural loop at 'Prosecution Evidence'"
+   ],
+   "non_substantive_streak": 4,
+   "adjournment_ratio": 0.8,
+   "priority": "Urgent Review"
+  }
+ },
+ {
+  "id": "CH-ALL-2023-004",
+  "case_number": "Crl. Misc. Bail 18421/2023",
+  "cnr": "UPHC01-034912-2023",
+  "title": "Public Infrastructure Tender Collusion & Bribery Investigation",
+  "summary": "High-scrutiny corruption and forged bank guarantee prosecution involving highway contractors and municipal engineers.",
+  "court": "High Court of Judicature at Allahabad",
+  "court_tier": "High Court",
+  "state": "Uttar Pradesh",
+  "category": "Economic / Fraud",
+  "raw_sections": "PC Act 7, 420 I.P.C., 467 IPC, 120B IPC",
+  "normalized_sections": [
+   {
+    "canonical": "IPC:7",
+    "statute": "IPC",
+    "section": "7",
+    "equivalent": "",
+    "description": "IPC:7"
+   },
+   {
+    "canonical": "IPC:420",
+    "statute": "IPC",
+    "section": "420",
+    "equivalent": "BNS:318",
+    "description": "Cheating & Dishonest Inducement"
+   },
+   {
+    "canonical": "IPC:467",
+    "statute": "IPC",
+    "section": "467",
+    "equivalent": "",
+    "description": "IPC:467"
+   },
+   {
+    "canonical": "IPC:120B",
+    "statute": "IPC",
+    "section": "120B",
+    "equivalent": "BNS:61",
+    "description": "Criminal Conspiracy"
+   },
+   {
+    "canonical": "PC_ACT:7",
+    "statute": "PC_ACT",
+    "section": "7",
+    "equivalent": "",
+    "description": "PC_ACT:7"
+   },
+   {
+    "canonical": "PC_ACT:420",
+    "statute": "PC_ACT",
+    "section": "420",
+    "equivalent": "",
+    "description": "PC_ACT:420"
+   }
+  ],
+  "filing_date": "2023-09-05",
+  "next_hearing_date": "2026-12-16",
+  "months_pending": 39,
+  "days_since_substantive": 112,
+  "stage": "Bail & Quashing Petitions",
+  "status_tags": [
+   "Active",
+   "Pending",
+   "Hyped"
+  ],
+  "undertrial_custody": false,
+  "is_sample": true,
+  "source_url": "",
+  "source_name": "Sample data",
+  "hearings": [
+   {
+    "date": "2025-08-12",
+    "purpose": "Bail arguments heard",
+    "order_text": "Substantive submissions on parity recorded.",
+    "category": "Arguments & Final Hearing",
+    "substantive": true,
+    "extracted": {
+     "raw_text": "Substantive submissions on parity recorded.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "Not specified",
+     "event_category": "administrative / misc",
+     "substantive_progress": false,
+     "confidence": 0.55,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2025-12-03",
+    "purpose": "Awaiting case diary",
+    "order_text": "Case diary not received; put up on 10.03.",
+    "category": "Awaiting Report / FSL / Investigation",
+    "substantive": false,
+    "extracted": {
+     "raw_text": "Case diary not received; put up on 10.03.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "10.03",
+     "event_category": "procedural order",
+     "substantive_progress": false,
+     "confidence": 0.65,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2026-04-17",
+    "purpose": "Time sought by State",
+    "order_text": "Adjourned for counter; listed on 05.08.",
+    "category": "Procedural Delay / Adjournment",
+    "substantive": false,
+    "extracted": {
+     "raw_text": "Adjourned for counter; listed on 05.08.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "05.08",
+     "event_category": "procedural order",
+     "substantive_progress": false,
+     "confidence": 0.65,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2026-08-24",
+    "purpose": "Not reached on board",
+    "order_text": "Heavy board; put up on 16.12.2026.",
+    "category": "Procedural Delay / Adjournment",
+    "substantive": false,
+    "extracted": {
+     "raw_text": "Heavy board; put up on 16.12.2026.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "16.12.2026",
+     "event_category": "procedural order",
+     "substantive_progress": false,
+     "confidence": 0.65,
+     "needs_human_review": true
+    }
+   }
+  ],
+  "intelligence": {
+   "remaining_months_low": 21,
+   "remaining_months_high": 57,
+   "remaining_months_median": 36.6,
+   "prob_pending_gt_12m": 0.28,
+   "hazard_ratio": 0.437,
+   "stall_score": 64,
+   "stall_flags": [
+    "No substantive progress in 112 days",
+    "High adjournment ratio (75%)",
+    "Repeated procedural loop at 'Bail & Quashing Petitions'"
+   ],
+   "non_substantive_streak": 3,
+   "adjournment_ratio": 0.75,
+   "priority": "Repeated Delay"
+  }
+ },
+ {
+  "id": "CH-SC-2024-001",
+  "case_number": "WP (Crl.) No. 142/2024",
+  "cnr": "SCIN01-004192-2024",
+  "title": "Digital Evidence Privacy & Encrypted Device Seizure Guidelines",
+  "summary": "Constitutional challenge examining procedural safeguards during law enforcement seizure of journalists' and citizens' electronic devices under BNSS/CrPC.",
+  "court": "Supreme Court of India",
+  "court_tier": "Supreme Court",
+  "state": "New Delhi",
+  "category": "Constitutional",
+  "raw_sections": "Constitution Art. 21, CrPC 91, BNSS 94, IT Act 69",
+  "normalized_sections": [
+   {
+    "canonical": "CRPC:91",
+    "statute": "CRPC",
+    "section": "91",
+    "equivalent": "",
+    "description": "CRPC:91"
+   },
+   {
+    "canonical": "BNSS:94",
+    "statute": "BNSS",
+    "section": "94",
+    "equivalent": "",
+    "description": "BNSS:94"
+   },
+   {
+    "canonical": "IT_ACT:69",
+    "statute": "IT_ACT",
+    "section": "69",
+    "equivalent": "",
+    "description": "IT_ACT:69"
+   }
+  ],
+  "filing_date": "2024-03-14",
+  "next_hearing_date": "2026-12-18",
+  "months_pending": 33,
+  "days_since_substantive": 19,
+  "stage": "Final Arguments (Constitution Bench Reference)",
+  "status_tags": [
+   "Active",
+   "Pending",
+   "Hyped",
+   "High Crowd Engagement"
+  ],
+  "undertrial_custody": false,
+  "is_sample": true,
+  "source_url": "",
+  "source_name": "Sample data",
+  "hearings": [
+   {
+    "date": "2024-04-08",
+    "purpose": "Notice issued to Union Government",
+    "order_text": "Issue notice returnable in 4 weeks.",
+    "category": "Notice / Summons / Appearance",
+    "substantive": false,
+    "extracted": {
+     "raw_text": "Issue notice returnable in 4 weeks.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "Not specified",
+     "event_category": "administrative / misc",
+     "substantive_progress": false,
+     "confidence": 0.55,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2024-08-21",
+    "purpose": "Awaiting counter affidavit",
+    "order_text": "Time sought by ASG to file status report; adjourned.",
+    "category": "Awaiting Report / FSL / Investigation",
+    "substantive": false,
+    "extracted": {
+     "raw_text": "Time sought by ASG to file status report; adjourned.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "Not specified",
+     "event_category": "procedural order",
+     "substantive_progress": false,
+     "confidence": 0.55,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2025-02-11",
+    "purpose": "Interim guidelines submissions",
+    "order_text": "Arguments heard in part on digital seizure safeguards.",
+    "category": "Arguments & Final Hearing",
+    "substantive": true,
+    "extracted": {
+     "raw_text": "Arguments heard in part on digital seizure safeguards.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "Not specified",
+     "event_category": "administrative / misc",
+     "substantive_progress": false,
+     "confidence": 0.55,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2025-11-04",
+    "purpose": "Adjourned due to bench reconstitution",
+    "order_text": "Not reached; put up before appropriate bench.",
+    "category": "Procedural Delay / Adjournment",
+    "substantive": false,
+    "extracted": {
+     "raw_text": "Not reached; put up before appropriate bench.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "Not specified",
+     "event_category": "administrative / misc",
+     "substantive_progress": false,
+     "confidence": 0.55,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2026-11-14",
+    "purpose": "Final arguments and written submissions",
+    "order_text": "Substantive submissions recorded; listed for 18.12.2026.",
+    "category": "Arguments & Final Hearing",
+    "substantive": true,
+    "extracted": {
+     "raw_text": "Substantive submissions recorded; listed for 18.12.2026.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "18.12.2026",
+     "event_category": "administrative / misc",
+     "substantive_progress": false,
+     "confidence": 0.65,
+     "needs_human_review": true
+    }
+   }
+  ],
+  "intelligence": {
+   "remaining_months_low": 1,
+   "remaining_months_high": 4,
+   "remaining_months_median": 2.0,
+   "prob_pending_gt_12m": 0.95,
+   "hazard_ratio": 0.595,
+   "stall_score": 17,
+   "stall_flags": [],
+   "non_substantive_streak": 0,
+   "adjournment_ratio": 0.6,
+   "priority": "Normal Progress"
+  }
+ },
+ {
+  "id": "CH-SC-2026-005",
+  "case_number": "Crl. Appeal No. 2219/2026",
+  "cnr": "SCIN01-009841-2026",
+  "title": "AI Deepfake Election Disinformation & Platform Liability Appeal",
+  "summary": "Newly admitted Supreme Court appeal testing intermediary safe-harbour immunity and criminal liability for synthetic media impersonation.",
+  "court": "Supreme Court of India",
+  "court_tier": "Supreme Court",
+  "state": "New Delhi",
+  "category": "Cybercrime",
+  "raw_sections": "IT Act 66C, IT Act 66D, BNS 318, BNS 336",
+  "normalized_sections": [
+   {
+    "canonical": "BNS:318",
+    "statute": "BNS",
+    "section": "318",
+    "equivalent": "IPC:420",
+    "description": "Cheating & Dishonest Inducement"
+   },
+   {
+    "canonical": "BNS:336",
+    "statute": "BNS",
+    "section": "336",
+    "equivalent": "",
+    "description": "BNS:336"
+   },
+   {
+    "canonical": "IT_ACT:66C",
+    "statute": "IT_ACT",
+    "section": "66C",
+    "equivalent": "",
+    "description": "IT_ACT:66C"
+   },
+   {
+    "canonical": "IT_ACT:66D",
+    "statute": "IT_ACT",
+    "section": "66D",
+    "equivalent": "",
+    "description": "IT_ACT:66D"
+   }
+  ],
+  "filing_date": "2026-09-22",
+  "next_hearing_date": "2026-12-14",
+  "months_pending": 2,
+  "days_since_substantive": 14,
+  "stage": "Admission & Interim Relief",
+  "status_tags": [
+   "New",
+   "Active",
+   "Hyped",
+   "High Crowd Engagement"
+  ],
+  "undertrial_custody": false,
+  "is_sample": true,
+  "source_url": "",
+  "source_name": "Sample data",
+  "hearings": [
+   {
+    "date": "2026-10-12",
+    "purpose": "Notice and interim hearing",
+    "order_text": "Leave granted; notice issued to MeitY and respondents.",
+    "category": "Notice / Summons / Appearance",
+    "substantive": false,
+    "extracted": {
+     "raw_text": "Leave granted; notice issued to MeitY and respondents.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "Not specified",
+     "event_category": "administrative / misc",
+     "substantive_progress": false,
+     "confidence": 0.55,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2026-11-19",
+    "purpose": "Arguments on interim takedown protocol",
+    "order_text": "Substantive hearing on platform compliance; listed 14.12.2026.",
+    "category": "Arguments & Final Hearing",
+    "substantive": true,
+    "extracted": {
+     "raw_text": "Substantive hearing on platform compliance; listed 14.12.2026.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "14.12.2026",
+     "event_category": "administrative / misc",
+     "substantive_progress": false,
+     "confidence": 0.65,
+     "needs_human_review": true
+    }
+   }
+  ],
+  "intelligence": {
+   "remaining_months_low": 29,
+   "remaining_months_high": 77,
+   "remaining_months_median": 49.5,
+   "prob_pending_gt_12m": 0.22,
+   "hazard_ratio": 0.622,
+   "stall_score": 14,
+   "stall_flags": [],
+   "non_substantive_streak": 0,
+   "adjournment_ratio": 0.5,
+   "priority": "Normal Progress"
+  }
+ },
+ {
+  "id": "CH-KAR-2025-006",
+  "case_number": "WP 11402/2025 (PIL)",
+  "cnr": "KAHC01-029104-2025",
+  "title": "Urban Lake Encroachment & Industrial Effluent Prosecution",
+  "summary": "Public interest litigation monitoring criminal environmental violations and delayed municipal compliance across 18 lake basins.",
+  "court": "High Court of Karnataka",
+  "court_tier": "High Court",
+  "state": "Karnataka",
+  "category": "PIL / Civil",
+  "raw_sections": "Water Act 44, EPA 15, BNS 279",
+  "normalized_sections": [
+   {
+    "canonical": "BNS:279",
+    "statute": "BNS",
+    "section": "279",
+    "equivalent": "",
+    "description": "BNS:279"
+   }
+  ],
+  "filing_date": "2025-04-03",
+  "next_hearing_date": "2026-12-20",
+  "months_pending": 20,
+  "days_since_substantive": 28,
+  "stage": "Compliance Monitoring",
+  "status_tags": [
+   "Active",
+   "High Crowd Engagement",
+   "Pending"
+  ],
+  "undertrial_custody": false,
+  "is_sample": true,
+  "source_url": "",
+  "source_name": "Sample data",
+  "hearings": [
+   {
+    "date": "2026-02-11",
+    "purpose": "Status report filed by Pollution Board",
+    "order_text": "Court directed joint survey within 6 weeks.",
+    "category": "Awaiting Report / FSL / Investigation",
+    "substantive": false,
+    "extracted": {
+     "raw_text": "Court directed joint survey within 6 weeks.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "Not specified",
+     "event_category": "administrative / misc",
+     "substantive_progress": false,
+     "confidence": 0.55,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2026-06-18",
+    "purpose": "Compliance hearing",
+    "order_text": "Substantive directions issued on sewage diversion.",
+    "category": "Misc. Procedural Listing",
+    "substantive": false,
+    "extracted": {
+     "raw_text": "Substantive directions issued on sewage diversion.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "Not specified",
+     "event_category": "administrative / misc",
+     "substantive_progress": false,
+     "confidence": 0.55,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2026-11-05",
+    "purpose": "Arguments on contempt notice",
+    "order_text": "Show-cause notice issued; put up on 20.12.2026.",
+    "category": "Arguments & Final Hearing",
+    "substantive": true,
+    "extracted": {
+     "raw_text": "Show-cause notice issued; put up on 20.12.2026.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "20.12.2026",
+     "event_category": "procedural order",
+     "substantive_progress": false,
+     "confidence": 0.65,
+     "needs_human_review": true
+    }
+   }
+  ],
+  "intelligence": {
+   "remaining_months_low": 11,
+   "remaining_months_high": 30,
+   "remaining_months_median": 19.1,
+   "prob_pending_gt_12m": 0.47,
+   "hazard_ratio": 0.741,
+   "stall_score": 21,
+   "stall_flags": [],
+   "non_substantive_streak": 0,
+   "adjournment_ratio": 0.67,
+   "priority": "Normal Progress"
+  }
+ },
+ {
+  "id": "CH-SC-2025-007",
+  "case_number": "Crl. Appeal 1094/2025",
+  "cnr": "SCIN01-005519-2025",
+  "title": "Bail Jurisprudence Under PMLA Twin Conditions & Prolonged Incarceration",
+  "summary": "Key Supreme Court scrutiny on balancing statutory PMLA bail rigors against Article 21 speedy trial guarantees when trial completion exceeds 4 years.",
+  "court": "Supreme Court of India",
+  "court_tier": "Supreme Court",
+  "state": "New Delhi",
+  "category": "Economic / Fraud",
+  "raw_sections": "PMLA 3, PMLA 45, Constitution Art. 21",
+  "normalized_sections": [
+   {
+    "canonical": "PMLA:3",
+    "statute": "PMLA",
+    "section": "3",
+    "equivalent": "",
+    "description": "PMLA:3"
+   },
+   {
+    "canonical": "PMLA:45",
+    "statute": "PMLA",
+    "section": "45",
+    "equivalent": "",
+    "description": "PMLA:45"
+   }
+  ],
+  "filing_date": "2025-01-28",
+  "next_hearing_date": "2026-12-10",
+  "months_pending": 22,
+  "days_since_substantive": 12,
+  "stage": "Final Hearing",
+  "status_tags": [
+   "Active",
+   "Pending",
+   "Hyped",
+   "High Crowd Engagement"
+  ],
+  "undertrial_custody": true,
+  "is_sample": true,
+  "source_url": "",
+  "source_name": "Sample data",
+  "hearings": [
+   {
+    "date": "2025-07-22",
+    "purpose": "Bail interim arguments",
+    "order_text": "Notice issued on delay in trial completion.",
+    "category": "Arguments & Final Hearing",
+    "substantive": true,
+    "extracted": {
+     "raw_text": "Notice issued on delay in trial completion.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "Not specified",
+     "event_category": "administrative / misc",
+     "substantive_progress": false,
+     "confidence": 0.55,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2026-03-19",
+    "purpose": "Arguments on witness list size",
+    "order_text": "ED directed to submit pruned witness schedule.",
+    "category": "Evidence & Witness Examination",
+    "substantive": true,
+    "extracted": {
+     "raw_text": "ED directed to submit pruned witness schedule.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "Not specified",
+     "event_category": "administrative / misc",
+     "substantive_progress": false,
+     "confidence": 0.55,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2026-11-21",
+    "purpose": "Final arguments",
+    "order_text": "Part-heard; listed on 10.12.2026.",
+    "category": "Arguments & Final Hearing",
+    "substantive": true,
+    "extracted": {
+     "raw_text": "Part-heard; listed on 10.12.2026.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "10.12.2026",
+     "event_category": "procedural order",
+     "substantive_progress": false,
+     "confidence": 0.65,
+     "needs_human_review": true
+    }
+   }
+  ],
+  "intelligence": {
+   "remaining_months_low": 2,
+   "remaining_months_high": 5,
+   "remaining_months_median": 3.1,
+   "prob_pending_gt_12m": 0.95,
+   "hazard_ratio": 0.878,
+   "stall_score": 1,
+   "stall_flags": [],
+   "non_substantive_streak": 0,
+   "adjournment_ratio": 0.0,
+   "priority": "Normal Progress"
+  }
+ },
+ {
+  "id": "CH-MAD-2026-008",
+  "case_number": "Crl. OP 7742/2026",
+  "cnr": "TNMD01-019283-2026",
+  "title": "Crypto Ponzi & Cross-Border Wallet Freeze Petition",
+  "summary": "Newly registered petition challenging prolonged bank/exchange account freezes and seeking expedited trial schedule in multi-crore crypto fraud.",
+  "court": "High Court of Madras",
+  "court_tier": "High Court",
+  "state": "Tamil Nadu",
+  "category": "Cybercrime",
+  "raw_sections": "BNS 318, 420 IPC, IT Act 66D, BUDS Act 21",
+  "normalized_sections": [
+   {
+    "canonical": "IPC:318",
+    "statute": "IPC",
+    "section": "318",
+    "equivalent": "",
+    "description": "IPC:318"
+   },
+   {
+    "canonical": "IPC:420",
+    "statute": "IPC",
+    "section": "420",
+    "equivalent": "BNS:318",
+    "description": "Cheating & Dishonest Inducement"
+   },
+   {
+    "canonical": "BNS:318",
+    "statute": "BNS",
+    "section": "318",
+    "equivalent": "IPC:420",
+    "description": "Cheating & Dishonest Inducement"
+   },
+   {
+    "canonical": "BNS:420",
+    "statute": "BNS",
+    "section": "420",
+    "equivalent": "",
+    "description": "BNS:420"
+   },
+   {
+    "canonical": "IT_ACT:66D",
+    "statute": "IT_ACT",
+    "section": "66D",
+    "equivalent": "",
+    "description": "IT_ACT:66D"
+   }
+  ],
+  "filing_date": "2026-10-08",
+  "next_hearing_date": "2026-12-15",
+  "months_pending": 2,
+  "days_since_substantive": 21,
+  "stage": "Notice & Status Report",
+  "status_tags": [
+   "New",
+   "Active",
+   "Hyped"
+  ],
+  "undertrial_custody": false,
+  "is_sample": true,
+  "source_url": "",
+  "source_name": "Sample data",
+  "hearings": [
+   {
+    "date": "2026-10-29",
+    "purpose": "Notice to Cyber Crime Wing",
+    "order_text": "Investigating officer directed to file frozen-asset schedule.",
+    "category": "Notice / Summons / Appearance",
+    "substantive": false,
+    "extracted": {
+     "raw_text": "Investigating officer directed to file frozen-asset schedule.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "Not specified",
+     "event_category": "administrative / misc",
+     "substantive_progress": false,
+     "confidence": 0.55,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2026-11-12",
+    "purpose": "Bail & defreeze submissions",
+    "order_text": "Substantive hearing partly heard; put up on 15.12.2026.",
+    "category": "Arguments & Final Hearing",
+    "substantive": true,
+    "extracted": {
+     "raw_text": "Substantive hearing partly heard; put up on 15.12.2026.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "15.12.2026",
+     "event_category": "procedural order",
+     "substantive_progress": false,
+     "confidence": 0.65,
+     "needs_human_review": true
+    }
+   }
+  ],
+  "intelligence": {
+   "remaining_months_low": 21,
+   "remaining_months_high": 57,
+   "remaining_months_median": 36.6,
+   "prob_pending_gt_12m": 0.28,
+   "hazard_ratio": 0.622,
+   "stall_score": 15,
+   "stall_flags": [],
+   "non_substantive_streak": 0,
+   "adjournment_ratio": 0.5,
+   "priority": "Normal Progress"
+  }
+ },
+ {
+  "id": "CH-GUJ-2024-010",
+  "case_number": "Crl. Misc. 8812/2024",
+  "cnr": "GJHC01-017442-2024",
+  "title": "GST Fake Invoicing Syndicate & Input Tax Credit Fraud",
+  "summary": "Economic offences trial tracking 48 shell entities; currently moving at regular intervals with substantive documentary evidence admitted.",
+  "court": "High Court of Gujarat",
+  "court_tier": "High Court",
+  "state": "Gujarat",
+  "category": "Economic / Fraud",
+  "raw_sections": "CGST Act 132, BNS 318, IPC 420",
+  "normalized_sections": [
+   {
+    "canonical": "IPC:420",
+    "statute": "IPC",
+    "section": "420",
+    "equivalent": "BNS:318",
+    "description": "Cheating & Dishonest Inducement"
+   },
+   {
+    "canonical": "BNS:318",
+    "statute": "BNS",
+    "section": "318",
+    "equivalent": "IPC:420",
+    "description": "Cheating & Dishonest Inducement"
+   }
+  ],
+  "filing_date": "2024-08-19",
+  "next_hearing_date": "2026-12-22",
+  "months_pending": 27,
+  "days_since_substantive": 24,
+  "stage": "Evidence & Audit Verification",
+  "status_tags": [
+   "Active",
+   "Pending"
+  ],
+  "undertrial_custody": false,
+  "is_sample": true,
+  "source_url": "",
+  "source_name": "Sample data",
+  "hearings": [
+   {
+    "date": "2026-05-14",
+    "purpose": "Charge framed",
+    "order_text": "Charges framed under CGST 132 and 420 IPC.",
+    "category": "Framing of Charges",
+    "substantive": true,
+    "extracted": {
+     "raw_text": "Charges framed under CGST 132 and 420 IPC.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "Not specified",
+     "event_category": "administrative / misc",
+     "substantive_progress": false,
+     "confidence": 0.55,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2026-08-29",
+    "purpose": "Documentary evidence marked",
+    "order_text": "Exhibits P-1 to P-24 admitted.",
+    "category": "Evidence & Witness Examination",
+    "substantive": true,
+    "extracted": {
+     "raw_text": "Exhibits P-1 to P-24 admitted.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": false,
+     "awaiting_report": false,
+     "next_hearing_date": "Not specified",
+     "event_category": "administrative / misc",
+     "substantive_progress": false,
+     "confidence": 0.55,
+     "needs_human_review": true
+    }
+   },
+   {
+    "date": "2026-11-09",
+    "purpose": "Witness examination",
+    "order_text": "PW-4 examined; listed on 22.12.2026.",
+    "category": "Evidence & Witness Examination",
+    "substantive": true,
+    "extracted": {
+     "raw_text": "PW-4 examined; listed on 22.12.2026.",
+     "accused_absent": false,
+     "nbw_issued": false,
+     "bail_granted": false,
+     "bail_rejected": false,
+     "evidence_recorded": true,
+     "awaiting_report": false,
+     "next_hearing_date": "22.12.2026",
+     "event_category": "substantive order",
+     "substantive_progress": true,
+     "confidence": 0.75,
+     "needs_human_review": false
+    }
+   }
+  ],
+  "intelligence": {
+   "remaining_months_low": 4,
+   "remaining_months_high": 11,
+   "remaining_months_median": 7.0,
+   "prob_pending_gt_12m": 0.82,
+   "hazard_ratio": 1.0,
+   "stall_score": 3,
+   "stall_flags": [],
+   "non_substantive_streak": 0,
+   "adjournment_ratio": 0.0,
+   "priority": "Normal Progress"
+  }
+ }
+]
