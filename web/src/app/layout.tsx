@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { Source_Sans_3 } from "next/font/google";
 import "./globals.css";
 
@@ -18,6 +19,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="en-IN" className={source.variable} suppressHydrationWarning>
       <body className="min-h-screen antialiased selection:bg-accent/20" suppressHydrationWarning>
         {children}
+        {/* Vercel only: the script does not exist on GitHub Pages. */}
+        {process.env.VERCEL && <Analytics />}
       </body>
     </html>
   );
