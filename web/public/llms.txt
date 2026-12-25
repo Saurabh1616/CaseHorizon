@@ -1,0 +1,25 @@
+# CaseHorizon
+
+> How long Indian courts take, from public records. Free, no login.
+
+One page with tabs: https://casehorizon.vercel.app/
+
+## What it shows
+
+- Judgments: High Court decisions with registration date, decision date, outcome and the order PDF, plus recent reported Supreme Court judgments
+- Court timelines: median time from registration to decision for each High Court, and by case type
+- News and video: legal press, national papers and the courts' own YouTube channels
+- Citation tools: converts between IPC/BNS and CrPC/BNSS citations
+- Case triage: ranks a CSV of cases by stall risk, in the browser
+
+## Limits
+
+- The archives hold decided cases only, so real waits are longer than the figures shown
+- Coverage differs by court; courts under 500 decisions are marked and left out of the ranking
+- Case types are inferred from case-number prefixes and are approximate
+- The case files in the triage tool are invented samples, not real cases
+
+## Data
+
+- [Court figures and judgments (JSON)](https://casehorizon.vercel.app/data/judgments.json): from the Indian High Court and Supreme Court judgment archives by Dattam Labs (CC BY 4.0)
+- [Source code](https://github.com/Saurabh1616/CaseHorizon)
